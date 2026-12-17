@@ -50,7 +50,7 @@ PlaygroundPage.current.setLiveView(LabelDemo())
 /*:
  - Experiment: Change the **arguments** for `width` and `height` in `.frame(width: 300, height: 120)` and watch the rectangle change. 🟧 What happens if you swap the order of the labels?
 
- - callout(Exercise ✍️): Write a function `cheer(for name: String)` that sings `"Go, \(name), go! 📣"`. Then delete the `/*` and `*/` lines below to call it.
+ - callout(Exercise ✍️): Write a function `cheer(for name: String)` that sings `"Go, \(name), go! 📣"`. Then delete the opening and closing block comment marker lines below to call it.
 
  - callout(Error? 🛑): *Incorrect argument label in call* means the label in the call doesn’t match the declaration. Type the function name and let autocompletion fill in the labels.
  */

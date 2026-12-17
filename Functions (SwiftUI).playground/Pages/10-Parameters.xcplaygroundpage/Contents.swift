@@ -30,11 +30,14 @@ PlaygroundPage.current.setLiveView(
  - Experiment: Add your own call, like `row(your: "pizza")`. 🍕 One function, endless songs!
 
  - callout(Exercise ✍️): Add a **second** parameter so the stream can change too.
-   - Separate parameters with a comma: `(your vehicle: String, down place: String)`
-   - Change the second line to `"Gently down the \(place)"`
-   - Fix the three calls above. Example: `row(your: "boat", down: "stream")`
-   - Then delete the `/*` and `*/` lines below to sing two more verses. 🚲🛷
-
+ */
+/*:
+ - Separate parameters with a comma: `(your vehicle: String, down place: String)`
+ - Change the second line to `"Gently down the \(place)"`
+ - Fix the three calls above. Example: `row(your: "boat", down: "stream")`
+ - Then delete the opening and closing block comment marker lines below to sing two more verses. 🚲🛷
+ */
+/*:
  - callout(Error? 🛑): *Missing argument for parameter 'down' in call* means a call needs the new value. Add `, down: "..."` to it.
  */
 /*

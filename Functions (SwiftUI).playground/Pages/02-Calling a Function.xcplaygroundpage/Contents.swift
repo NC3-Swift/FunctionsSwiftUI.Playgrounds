@@ -12,7 +12,8 @@ print(360)
  - 🔤 Turns what you give it (even a number) into text
  - ↩️ Adds a new line at the end
  - 🖥 Shows the text in the console
-
+ */
+/*:
  - callout(The big idea 💡): You don’t need to know **how** `print()` works to use it. Someone else wrote it once. Everyone reuses it. ♻️
 
  ---

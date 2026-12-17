@@ -7,7 +7,8 @@ What if a function calls **itself**? 🤯
  - 🧴 Shampoo bottles say: *“Lather, rinse, repeat.”*
  - 🤖 A computer would lather, rinse, lather, rinse… forever!
  - 💥 This is an **infinite loop**. It isn’t truly infinite: the program runs out of memory and **crashes** (or the bottle runs out of shampoo 😅).
-
+ */
+/*:
  - Note: This page has no live view. An infinite loop never finishes, so the stage would never get its turn!
  */
 func rowTheBoat() {

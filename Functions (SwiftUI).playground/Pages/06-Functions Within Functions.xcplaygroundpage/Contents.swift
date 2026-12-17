@@ -27,7 +27,7 @@ func verseOne() {
 verseOne()
 
 /*:
- - callout(Exercise ✍️): Write a function for a new second verse 🚢 using `laughingSubmarine()` below. Call it `submarineVerse()`. Then delete the `/*` and `*/` lines under it to call it.
+ - callout(Exercise ✍️): Write a function for a new second verse 🚢 using `laughingSubmarine()` below. Call it `submarineVerse()`. Then delete the opening and closing block comment marker lines under it to call it.
  */
 func laughingSubmarine() {
     sing("Ha! Ha! Fooled you all")

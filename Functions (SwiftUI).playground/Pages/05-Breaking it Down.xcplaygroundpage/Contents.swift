@@ -7,7 +7,8 @@ Each verse of the rhyme follows a pattern:
  - 🚣 Lines 1 and 2 are the **same** every verse
  - 🎶 Lines 3 and 4 **change** every verse
  - 〰️ Take a breath between verses
-
+ */
+/*:
  - Note: Splitting a long list of steps into small, meaningful pieces is called **decomposition**. 🧩
  */
 func rowTheBoat() {
