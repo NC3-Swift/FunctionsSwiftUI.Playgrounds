@@ -8,7 +8,8 @@ import PlaygroundSupport
    - 🙋 Use your name or a friend’s name
    - 🔤 Swap a word for one that rhymes
    - 🎉 Just play around!
-
+ */
+/*:
  - callout(Exercise ✍️): Give one of your functions a **parameter**, so you can call it with different names or words. 🎁
  */
 

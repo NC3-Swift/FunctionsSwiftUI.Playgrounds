@@ -8,7 +8,8 @@
  - ♾️ Spot an **infinite loop** (a function calling itself)
  - 🔧 Change code in **one place** and see it change everywhere
  - 🎁 Pass values in with **parameters** and **argument labels**
-
+ */
+/*:
  - Note: Functions are a powerful kind of **abstraction**: one short name for lots of steps. 👕
 
  ### 🏋️ Exercises

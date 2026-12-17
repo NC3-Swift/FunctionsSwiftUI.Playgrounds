@@ -34,7 +34,8 @@ PlaygroundPage.current.setLiveView(
  - ✍️ More to write
  - 🧠 More to understand
  - 🛠 More to fix
-
+ */
+/*:
  - callout(Think about it 🤔): The red **×** badges mark repeated lines. How many lines are repeats? How could you fix that? Find out on the next page.
 
 [Previous](@previous)  |  page 3 of 14  |  [Next: A Single Piece of Work](@next)

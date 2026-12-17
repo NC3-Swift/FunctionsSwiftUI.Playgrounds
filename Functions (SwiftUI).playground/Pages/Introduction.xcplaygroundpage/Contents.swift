@@ -20,7 +20,8 @@ You reply: *“Meet you there. I just need to get dressed.”*
  - 🧩 Break a big job into small functions
  - 🎁 Pass information in with **parameters** and **argument labels**
  - 🎤 Watch a SwiftUI karaoke stage sing your code
-
+ */
+/*:
  - Experiment: Think of other short phrases that stand for lots of steps. 🤔
 
  - Note: Pages with a live view show it after the page runs. Click ▶︎ at the bottom left of the editor.
