@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <playground version='6.0' target-platform='osx' display-mode='rendered' executeOnSourceChanges='true'>
     <pages>
-        <page name='Introduction'/>
-        <page name='Calling a Function'/>
-        <page name='Repeating Yourself'/>
-        <page name='A Single Piece of Work'/>
-        <page name='Breaking it Down'/>
-        <page name='Functions Within Functions'/>
-        <page name='Infinite Loops'/>
-        <page name='Hiding Complexity'/>
-        <page name='Change Something Once'/>
-        <page name='Parameters'/>
-        <page name='Argument Labels'/>
-        <page name='Wrapping Up'/>
-        <page name='Meme Exercise'/>
-        <page name='Personal Meme'/>
+        <page name='01-Introduction'/>
+        <page name='02-Calling a Function'/>
+        <page name='03-Repeating Yourself'/>
+        <page name='04-A Single Piece of Work'/>
+        <page name='05-Breaking it Down'/>
+        <page name='06-Functions Within Functions'/>
+        <page name='07-Infinite Loops'/>
+        <page name='08-Hiding Complexity'/>
+        <page name='09-Change Something Once'/>
+        <page name='10-Parameters'/>
+        <page name='11-Argument Labels'/>
+        <page name='12-Wrapping Up'/>
+        <page name='13-Meme Exercise'/>
+        <page name='14-Personal Meme'/>
     </pages>
 </playground>
